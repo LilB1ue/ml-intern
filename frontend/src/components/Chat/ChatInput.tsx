@@ -55,6 +55,20 @@ const MODEL_OPTIONS: ModelOption[] = [
     modelPath: 'zai-org/GLM-5.1',
     avatarUrl: getHfAvatarUrl('zai-org/GLM-5.1'),
   },
+  {
+    id: 'gemini-2.5-pro',
+    name: 'Gemini 2.5 Pro',
+    description: 'Google',
+    modelPath: 'gemini/gemini-2.5-pro',
+    avatarUrl: 'https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06.svg',
+  },
+  {
+    id: 'gemini-2.5-flash',
+    name: 'Gemini 2.5 Flash',
+    description: 'Google',
+    modelPath: 'gemini/gemini-2.5-flash',
+    avatarUrl: 'https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06.svg',
+  },
 ];
 
 const findModelByPath = (path: string): ModelOption | undefined => {

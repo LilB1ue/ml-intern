@@ -65,6 +65,18 @@ AVAILABLE_MODELS = [
         "provider": "huggingface",
         "tier": "free",
     },
+    {
+        "id": "gemini/gemini-2.5-pro",
+        "label": "Gemini 2.5 Pro",
+        "provider": "gemini",
+        "tier": "free",
+    },
+    {
+        "id": "gemini/gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash",
+        "provider": "gemini",
+        "tier": "free",
+    },
 ]
 
 
